@@ -133,4 +133,4 @@ Data: `data/house_prices.csv` holds house sales dated May to July 2014 in Washin
 
 ## License
 
-GNU Affero General Public License v3.0, the license of the upstream project. See [LICENSE](LICENSE).
+[MIT](LICENSE).
