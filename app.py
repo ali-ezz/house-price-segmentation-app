@@ -437,7 +437,7 @@ elif selected == "batch prediction":
         'bedrooms': 3, 'bathrooms': 2.0, 'sqft_living': 2000, 'sqft_lot': 5000,
         'floors': 1.0, 'waterfront': 0, 'view': 0, 'condition': 3,
         'sqft_above': 1500, 'sqft_basement': 500, 'house_age': 30,
-        'years_since_renovation': 0, 'total_sqft': 7000, 'city': 'seattle'
+        'years_since_renovation': 0, 'total_sqft': 7000, 'city': 'Seattle'
     }
     template_df = pd.DataFrame([example_row])
     

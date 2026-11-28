@@ -26,7 +26,7 @@ print("  By Ahmed Abobakr")
 print("="*50)
 
 print(f"\n[{datetime.now().strftime('%H:%M:%S')}] Loading data...")
-df = pd.read_csv('archive (2)/output.csv')
+df = pd.read_csv('data/house_prices.csv')
 print(f"Original shape: {df.shape}")
 
 # --- 1. Advanced Preprocessing & Cleaning ---

@@ -20,7 +20,7 @@ if not os.path.exists('models'):
 print("starting professional model training pipeline...")
 
 print("\nloading data...")
-df = pd.read_csv('archive (2)/output.csv')
+df = pd.read_csv('data/house_prices.csv')
 print(f"original shape: {df.shape}")
 
 print("\nfeature engineering and cleaning...")

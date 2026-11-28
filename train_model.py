@@ -20,7 +20,7 @@ print("🚀 Starting Professional Model Training Pipeline...")
 
 # 1. Load Data
 print("\n1️⃣ Loading Data...")
-df = pd.read_csv('archive (2)/output.csv')
+df = pd.read_csv('data/house_prices.csv')
 print(f"   Original shape: {df.shape}")
 
 # 2. Basic Cleaning & Feature Engineering

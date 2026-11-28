@@ -28,7 +28,7 @@ print("="*50)
 
 # --- 1. Load & Clean Data ---
 print(f"\n[{datetime.now().strftime('%H:%M:%S')}] Loading & Cleaning...")
-df = pd.read_csv('archive (2)/output.csv')
+df = pd.read_csv('data/house_prices.csv')
 
 # Basic Cleaning
 df = df.drop_duplicates()
